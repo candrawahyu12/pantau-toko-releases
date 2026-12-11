@@ -1,8 +1,8 @@
-version: 0.1.34
+version: 0.1.35
 files:
-  - url: Pantau-Toko-Setup-0.1.34.exe
-    sha512: UTgikaoooBF5po2ly8WEE59wkwkBNRssCnfAvSE2WJKT2qCOIh4OSCYCtfphGIgfqcJKDBZzbyTgM6ltw6E3Xg==
-    size: 78184471
-path: Pantau-Toko-Setup-0.1.34.exe
-sha512: UTgikaoooBF5po2ly8WEE59wkwkBNRssCnfAvSE2WJKT2qCOIh4OSCYCtfphGIgfqcJKDBZzbyTgM6ltw6E3Xg==
-releaseDate: '2026-12-09T13:47:04.634Z'
+  - url: Pantau-Toko-Setup-0.1.35.exe
+    sha512: bgxN0zCFuMsNXGMZcGtD8/V6rnR5orXlE7XxAhnQ5i1qpROG0Gj1f/vVXllyscTXQwoqkF7v0mLCcIx7l1X8lw==
+    size: 78184606
+path: Pantau-Toko-Setup-0.1.35.exe
+sha512: bgxN0zCFuMsNXGMZcGtD8/V6rnR5orXlE7XxAhnQ5i1qpROG0Gj1f/vVXllyscTXQwoqkF7v0mLCcIx7l1X8lw==
+releaseDate: '2026-12-11T12:01:53.413Z'
